@@ -11,5 +11,5 @@ model Task {
   title       String
   description String?
   done        Boolean  @default(false)
-  createdAt   DateTime @default(now())
+  creatAtedAt DateTime @default(now())
 }
